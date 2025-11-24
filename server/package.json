@@ -1,0 +1,23 @@
+{
+  "name": "chatbox-server",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "express": "^4.21.2",
+    "http": "0.0.1-security",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  },
+  "description": "1. npm install\r 2. copy .env with PORT if needed\r 3. npm run dev\r 4. ensure client NEXT_PUBLIC_SOCKET_URL points to http://localhost:4000",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
