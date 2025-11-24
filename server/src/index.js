@@ -184,6 +184,12 @@ io.on("connection", (socket) => {
   });
 });
 
+app.get("/", (req, res) => {
+  res.send("Chat server running ✅");
+});
+
+// 
+
 server.listen(PORT, () => {
   console.log(`Chat server listening on http://localhost:${PORT}`);
 });
